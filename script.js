@@ -1,40 +1,14 @@
+import { films } from "./mockData.js";
+
 const wrapper = document.querySelector('.content__cards');
 const searchInput = document.querySelector('#search-input');
 const searchButton = document.querySelector('#search-button');
 
+// console.log(films);
 
 
 
 
-export const films = [
-    {
-        id: 0,
-        title: 'Марсианин',
-        originalTitle: 'The Martian 2015',
-        category: 'Фантастика, приключения',
-        rating: 7.8,
-        link: './film.html',
-        image: './images/card.png',
-    },
-    {
-        id: 1,
-        title: 'Марсианин 2',
-        originalTitle: 'The Martian 2015',
-        category: 'Фантастика, приключения',
-        rating: 7.8,
-        link: './film.html',
-        image: './images/card.png',
-    },
-    {
-        id: 2,
-        title: 'Марсианин 3',
-        originalTitle: 'The Martian 2015',
-        category: 'Фантастика, приключения',
-        rating: 7.8,
-        link: './film.html',
-        image: './images/card.png',
-    },
-];
 
 
 
@@ -61,10 +35,35 @@ const render = (array) => {
 };
 
 
-
 searchButton.addEventListener('click', () => {
-  render(films.filter((item) => item.title.includes(searchInput.value)
-  ));
+    render(films.filter((film) => film.title.toLocaleLowerCase().includes(searchInput.value.toLocaleLowerCase())))
 })
 
+
+
 render(films)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// searchButton.addEventListener('click', () => {
+//   render(films.filter((item) => item.title.includes(searchInput.value)
+//   ));
+// })

@@ -23,6 +23,8 @@ body {
 .header__logo {
   display: flex;
   flex-direction: column;
+  text-decoration: none;
+  color: inherit;
 }
 
 .header__title {
@@ -252,6 +254,8 @@ body {
 
 .content__film-image img {
   max-width: 450px;
+  object-fit: cover;
+  border-radius: 10px;
 }
 
 .content__film-description {
